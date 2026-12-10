@@ -52,3 +52,23 @@ mood_entity: select.difuser_mood_lighting
 timer_select_entity: select.difuser_timer
 time_remaining_entity: sensor.difuser_time_remaining
 problem_entity: binary_sensor.difuser_problem
+```
+
+### Opções Disponíveis
+
+| Opção | Tipo | Obrigatório | Descrição |
+| :--- | :--- | :---: | :--- |
+| `entity` | `string` | **Sim** | Entidade `fan` principal do difusor. |
+| `name` | `string` | Não | Título exibido no topo esquerdo do card (por defeito: `Difusor`). |
+| `light_entity` | `string` | Não | Entidade `light` responsável pelo LED RGB do difusor. |
+| `mood_entity` | `string` | Não | Entidade `select` dos modos de iluminação (`Cycle`, `Fixed`, `Nightlight`). |
+| `timer_select_entity` | `string` | Não | Entidade `select` para escolher a duração do temporizador. |
+| `time_remaining_entity` | `string` | Não | Entidade `sensor` que mostra os minutos restantes. |
+| `problem_entity` | `string` | Não | Entidade `binary_sensor` que indica falta de água. |
+| `invert_problem` | `boolean` | Não | Define como `true` caso o sensor de água funcione com lógica invertida (`off` = sem água). |
+
+---
+
+## 📸 Pré-visualização
+
+![Maxcio Diffuser Card](screenshot.png)
